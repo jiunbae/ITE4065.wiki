@@ -37,20 +37,20 @@ Redesign for performance.
 **Design Principles**: Reusable, readability and meaningful code, using high level features. (e.g. `auto`, `lambda`)
 
 - [x] Redesign well organized structure
-      - [x] [Aho-corasick automata](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L55)
-      - [x] Define `Final`, `Normal` and `Init` [states](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L26)
-      - [x] [Tracer](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L63) for trace requested query from map (*It's like a awesome* `iterator`)
-      - [x] Change `Trie` structure to 2d array (`maximum state size` × `char size(a-z)`)
-      - [x] [Operator](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L330) for solve assignment
+    - [x] [Aho-corasick automata](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L55)
+    - [x] Define `Final`, `Normal` and `Init` [states](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L26)
+    - [x] [Tracer](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L63) for trace requested query from map (*It's like a awesome* `iterator`)
+    - [x] Change `Trie` structure to 2d array (`maximum state size` × `char size(a-z)`)
+    - [x] [Operator](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L330) for solve assignment
 - [x] Design efficient add / deletion algorithm
-      - [x] [O(n) addition](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L294)
-      - [x] [O(n) (or similar) deletion](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L148)
+    - [x] [O(n) addition](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L294)
+    - [x] [O(n) (or similar) deletion](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/ahocorasick.h#L148)
 - [x] Multi thread Implementation
-      - [x] new [Thread pool](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/pool.h#L70)
-      - [x] High compatibility with lambda with support C++14 standard
-      - [x] Resolve race condition
-      - [x] Minimize shared memory
-      - [x] Implement thread safe [queue](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/pool.h#L18)
+    - [x] new [Thread pool](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/pool.h#L70)
+    - [x] High compatibility with lambda with support C++14 standard
+    - [x] Resolve race condition
+    - [x] Minimize shared memory
+    - [x] Implement thread safe [queue](https://github.com/MaybeS/ITE4065/blob/multi/project1/include/pool.h#L18)
 
 **Process**
 
