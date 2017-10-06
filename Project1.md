@@ -35,9 +35,9 @@ Redesign for performance.
 - [x] Change Trie structure to 2d array(`maximum state size` × `char size(a-z)`)
 - [x] Define `Final`, `Normal` and `Init` states as automata.
 - [ ] Design efficient add / deletion algorithm.
-      - [x] [Lazy update](https://github.com/MaybeS/ITE4065/blob/master/project1/include/ahocorasick.h#L102)
-      - [x] [O(n) addition](https://github.com/MaybeS/ITE4065/blob/master/project1/include/ahocorasick.h#L146)
-      - [ ] O(n) (or similar) deletion
+    - [x] [Lazy update](https://github.com/MaybeS/ITE4065/blob/master/project1/include/ahocorasick.h#L102)
+    - [x] [O(n) addition](https://github.com/MaybeS/ITE4065/blob/master/project1/include/ahocorasick.h#L146)
+    - [ ] O(n) (or similar) deletion
 
 **Process**
 
