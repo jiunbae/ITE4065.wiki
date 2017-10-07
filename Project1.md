@@ -3,8 +3,8 @@ This page for documentation Project1: Signal <master>
 # Review
 There's three versions of my implementation.
 - [master](https://github.com/MaybeS/ITE4065) version; [wiki](Project1)
-- [multi](https://github.com/MaybeS/ITE4065/tree/multi) thread version; [wiki](project1-multi-)
-- [single](https://github.com/MaybeS/ITE4065/tree/single) thread version; [wiki](project1-single-)
+- [multi](https://github.com/MaybeS/ITE4065/tree/multi) thread version; [wiki](project1-multi)
+- [single](https://github.com/MaybeS/ITE4065/tree/single) thread version; [wiki](project1-single)
 
 Of course, the `multi thread` implementation has the best performance. but it return query mismatch randomly on server (tiny and small set work well). And mismatched query is change every time with same code (if remove race-condition;just single thread). In the end, I switched to a lower performance implementation(`master`).
 
