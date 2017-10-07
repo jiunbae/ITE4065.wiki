@@ -55,7 +55,36 @@ Redesign for performance.
    2. Found matched pattern if `State` < `Init State`
    3. Append to result list if no exists in results.
 
+**Example**
 
+Example Input as
+```
+3 // init pattern count
+abc
+ab
+bbc
+Q abc
+Q bbca
+A bc
+Q abbc
+```
+
+After init patterns, we can make 2d array as below
+
+|      | a    | b    | c    |
+| ---- | ---- | ---- | ---- |
+| 0    | -    | -    | -    |
+| 1    | -    | -    | 0    |
+| 2    | -    | -    | -    |
+| 3    | 4    | 6    | -    |
+| 4    | -    | 1    | -    |
+| 5    | -    | -    | -    |
+| 6    | -    | 7    | -    |
+| 7    | -    | -    | 2    |
+
+*follow `update_table()`*
+
+And `abc` requested then start at 3(`Init State`), and follow node with 'a'. `[3][a]` is `4`, so next state is `4`. Find next char with next state, `[4][b]` is `1`. `1` is `Final State`(< `Init State`). So, there is matched pattern marked as `1`(`ab`). And next `[1][c]` is `0` and it is `Final State` too. Finally, find two accept pattern(`0`, `1`). And It is `ab`, `abc`.
 
 ## Waiting contributes!
 ​you can comments and make merge requests to fix my codes. :smile: 
