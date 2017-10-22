@@ -4,7 +4,7 @@ duplicated in [GitLab](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_IT
 
 ## Project List
 - [x] [Project 1: Signal](Project1)
-- [ ] [Project 2: Simple Two-phase locking with Readers-writer Lock]()
+- [ ] [Project 2: Simple Two-phase locking with Readers-writer Lock](Project2)
 
 ## Assignment List
 - Lab 01
