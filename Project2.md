@@ -22,7 +22,7 @@ The following classes are implemented.
 - [thread::safe::Counter](Project2#threadsafemutex)
 - [thread::safe::Container](Project2#threadsafecontainer)
 - [thread::Pool](Project2#threadpool)
-- [transaction::transaction](Project2#transactiontransaction)
+- [transaction::Operator](Project2#transactionoperator)
 - [Logger](Project2#logger)
 - [util::Random](Project2#utilrandom)
 
@@ -132,7 +132,7 @@ Write function writes a string to the stream over time, It may not be output seq
 
 Also, support ostream operator<< override.
 
-### transaction::transaction
+### transaction::Operator
 
 A special class for solving a given problem. Have *n* ***Logger***, *r* ***Record** through ***Container***. Process given task.
 
