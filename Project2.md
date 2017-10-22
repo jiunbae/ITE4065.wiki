@@ -113,7 +113,7 @@ Using this ***Operation*** class, the ***Container*** is made up of a more reada
 - `optional<size_t> commit(size_t build_id, const std::function<void(size_t, …)>& f)`
   It takes a *build_id* as argument and a function to process the commit. If the commit is successful, *count* is incremented by 1 and return *commit_id*
 - **private** `bool assert_deadlock(size_t thread_id, size_t record_id)`
-  It analyzes the dependencies based on the requests of the waiting *records* and checks whether the deadlock occurs.
+  It analyzes the dependencies based on the requests of the waiting *records* and checks whether the deadlock occurs. check if there is cycle in *depend* sets. Basically, `WRITE` has `READ` dependency.
 
 ### thread::Pool
 
