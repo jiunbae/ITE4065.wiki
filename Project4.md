@@ -26,7 +26,7 @@ Milestone 1 resolve performance bottlenecks of read-only transaction. Describe t
 
 The Process of read operation is as follow.
 
-![lock_mutex](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/raw/c249746dad0b6dce730d58513350bc5c66be08b0/project4/images/lock_mutex.png)
+![lock_mutex](https://github.com/MaybeS/ITE4065/blob/master/project4/images/lock_mutex.png?raw=true)
 
 *Figure 1. Read-only workload structure*
 
@@ -92,10 +92,10 @@ you can check the original result log on `project4/results`.
 And you can compare perf log between base and enhanced model.
 
 ![perf_base]
-(https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/raw/b074030c91a6b75b5114944a96d9c0dcb3e5724b/project4/images/perf_base.png)
+(https://github.com/MaybeS/ITE4065/blob/master/project4/images/perf_base.png?raw=true)
 
 * Image 2, Perf record of base model *
 
-![perf_enhanced](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/raw/b074030c91a6b75b5114944a96d9c0dcb3e5724b/project4/images/perf_enhanced.png)
+![perf_enhanced](https://github.com/MaybeS/ITE4065/blob/master/project4/images/perf_enhanced.png?raw=true)
 
 * Image 3, Perf record of enhanced model *
