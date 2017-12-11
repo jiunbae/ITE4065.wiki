@@ -90,14 +90,14 @@ you can check the original result log on `project4/results`.
 
 ![test result](https://github.com/MaybeS/ITE4065/blob/master/project4/results/result.png?raw=true)
 
-* Image 1, Test result *
+*Image 1, Test result*
 
 And you can compare perf log between base and enhanced model.
 
 ![perf_base](https://github.com/MaybeS/ITE4065/blob/master/project4/images/perf_base.png?raw=true)
 
-* Image 2, Perf record of base model *
+*Image 2, Perf record of base model*
 
 ![perf_enhanced](https://github.com/MaybeS/ITE4065/blob/master/project4/images/perf_enhanced.png?raw=true)
 
-* Image 3, Perf record of enhanced model *
+*Image 3, Perf record of enhanced model*
