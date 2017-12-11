@@ -21,6 +21,9 @@ Milestone 1 resolve performance bottlenecks of read-only transaction. Describe t
 
 ## The reality of the bottleneck
 
+See [Image 2, Perf record of base model]() and [Image 3, Perf record of enhanced model]  in bottom of page.
+
+You can check rate of `PolicyMutex` close to 50%. However, it can not be seen in the improved version..
 
 ## Read Process
 
