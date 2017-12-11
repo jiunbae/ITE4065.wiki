@@ -85,14 +85,13 @@ Sysbench 1.0.10
 
 you can check the original result log on `project4/results`.
 
-![test result](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/raw/7c8cbbf7ae58f2127f80e307d5926059e4590a9d/project4/results/result.png)
+![test result](https://github.com/MaybeS/ITE4065/blob/master/project4/results/result.png?raw=true)
 
 * Image 1, Test result *
 
 And you can compare perf log between base and enhanced model.
 
-![perf_base]
-(https://github.com/MaybeS/ITE4065/blob/master/project4/images/perf_base.png?raw=true)
+![perf_base](https://github.com/MaybeS/ITE4065/blob/master/project4/images/perf_base.png?raw=true)
 
 * Image 2, Perf record of base model *
 
