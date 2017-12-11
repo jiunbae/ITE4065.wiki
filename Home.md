@@ -1,8 +1,6 @@
 # ITE4065
 This is ITE4065(Parallel programming @ cs.hanyang) Wiki
 
-duplicated in [GitHub](https://github.com/MaybeS/ITE4065) for sort out my tasks.
-
 ## Labs
 
 - [x] Lab01: pthread practice
@@ -15,7 +13,7 @@ duplicated in [GitHub](https://github.com/MaybeS/ITE4065) for sort out my tasks.
 
 ## Projects
 - [x] [Project 1: Signal](Project1)
-    - See multi thread [Implementation](project1-multi-#my-implementation)
+    - See multi thread [Implementation](project1-multi)
 - [x] [Project 2: Simple Two-phase locking with Readers-writer Lock](Project2)
 - [x] [Project 3: Wait-Free Sanpshot](Project3)
 - [ ] [Project 4: Scalable Lock Manager](Project4)
