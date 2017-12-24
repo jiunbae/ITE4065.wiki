@@ -93,6 +93,14 @@ But this is not clear and I am expecting that someday it'll get an error. (but n
 
 ![design](https://github.com/MaybeS/ITE4065/blob/master/project4/images/design.png?raw=true)
 
+## Problem
+
+There are some problem in this design. In my design it takes a very long time because one victim performs all the physical deletions. 
+Furthermore, the latch-free design is not using `innobase` allocation method, so it is not properly monitored. This can cause a big problem for the whole system. The most important issue is that if you try to force `mysqld` to shut down before all of the physical deletes are done, mysql will detect that the memory has not been emptied and may cause an error.
+
+This problem can be solved by putting an exception in the assertion process of mysql before shutdown or using supported utility to allocation in latch-free design.
+
+**So when you test this project yourself, you should give a lot of time after test and before exiting mysql.**
 # Results
 
 Test on Linux System using sysbench
