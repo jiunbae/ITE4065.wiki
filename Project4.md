@@ -108,9 +108,11 @@ This problem can be solved by putting an exception in the assertion process of m
 Test on Linux System using sysbench
 
 Ubuntu 14.04.5 LTS
-Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.60GHz (with 32vCPU)
-Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz (with 32vCPU)
-Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.60GHz (with 36 vCPU)
+
+- Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.60GHz (with 32vCPU)
+- Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz (with 32vCPU)
+- Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.60GHz (with 36 vCPU)
+
 Sysbench 1.0.10
 
 you can check the original result log on `project4/results`.
