@@ -31,7 +31,7 @@ The Process of read operation is as follow. *(The innobase on the left and right
 
 ![lock_mutex](https://github.com/MaybeS/ITE4065/blob/master/project4/images/design2.png?raw=true)
 
-*Figure 1. Read-only workload structure*
+*Figure 1. Innobase workload structure*
 
 ## Solution
 
@@ -83,7 +83,7 @@ This object pool has not unrestricted size and it has an inefficient aspect in t
 
 # Milestone 2
 
-Most processes that are compatible with Milestone 1's operation will operate the same latch-free. The write operation is called through the `lock_clust_rec_modify_check_and_lock` function, and the `lock_rec_lock` is called again, so the read operation in Milestone 1 is designed as latch-free and the write operation is executed with the same latch-free logic.
+Most processes that are compatible with Milestone 1's operation will operate the same latch-free. The write operation is called through the `lock_clust_rec_modify_check_and_lock` function, and the `lock_rec_lock` is called again, so the read operation in Milestone 1 is designed as latch-free and the write operation is executed with the same latch-free logic.*(See Figure 1)*
 
 **I ran the sysbench test to write to it, but it was not a problem.**
 
@@ -92,6 +92,8 @@ But this is not clear and I am expecting that someday it'll get an error. (but n
 # Design
 
 ![design](https://github.com/MaybeS/ITE4065/blob/master/project4/images/design.png?raw=true)
+
+*Figure 2. Whole design*
 
 ## Problem
 
