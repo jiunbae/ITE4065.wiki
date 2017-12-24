@@ -22,4 +22,4 @@ This is ITE4065(Parallel programming @ cs.hanyang) Wiki
     - See multi thread [Implementation](project1-multi)
 - [x] [Project 2: Simple Two-phase locking with Readers-writer Lock](Project2)
 - [x] [Project 3: Wait-Free Sanpshot](Project3)
-- [ ] [Project 4: Scalable Lock Manager](Project4)
+- [x] [Project 4: Scalable Lock Manager](Project4)
