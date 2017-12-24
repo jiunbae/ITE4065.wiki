@@ -9,7 +9,7 @@ Innodb's lock manager is the first bottleneck, aiming to improve the performance
 **This project is divided into two major milestones.**
 
 - [x] [Milestone 1](Project4#milestone-1): Resolve performance bottlenecks of read-only transaction (due date: Dec 6, 2017)
-- [ ] [Milestone 2](Project4#milestone-2): Resolve performance bottlenecks of read/write transaction (due date: Dec 23, 2017)
+- [x] [Milestone 2](Project4#milestone-2): Resolve performance bottlenecks of read/write transaction (due date: Dec 23, 2017)
 
 # Analysis of lock manager
 
@@ -74,16 +74,33 @@ Even if performed logically deletion to lock, can't guarantee all of other threa
 
 This implementation is not very good for performance, As the number of nodes to be deleted increases, the victim thread waits for garbage collection to increase significantly. This can be solved by creating a special thread for garbage collection.  However, I have not implemented it because can not specifically determine the execution or end time of a specific thread in the current situation without affecting other tasks,.
 
+### Object Pool
+
+There is several implementation for object pool, but this is not fully implemented.
+The implemented lock allocation will be used to steal the lock from  garbage collector that the transaction is ended when a new lock allocation is requested. The timestamp value confirms that the transaction has ended.
+
+This object pool has not unrestricted size and it has an inefficient aspect in that **deletion must occur before the allocation**.
+
 # Milestone 2
 
-Not now,
+Most processes that are compatible with Milestone 1's operation will operate the same latch-free. The write operation is called through the `lock_clust_rec_modify_check_and_lock` function, and the `lock_rec_lock` is called again, so the read operation in Milestone 1 is designed as latch-free and the write operation is executed with the same latch-free logic.
+
+**I ran the sysbench test to write to it, but it was not a problem.**
+
+But this is not clear and I am expecting that someday it'll get an error. (but not now... and this makes me difficult to debug.)
+
+# Design
+
+![design](https://github.com/MaybeS/ITE4065/blob/master/project4/images/design.png?raw=true)
 
 # Results
 
 Test on Linux System using sysbench
 
 Ubuntu 14.04.5 LTS
-Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.6GHz
+Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.60GHz (with 32vCPU)
+Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz (with 32vCPU)
+Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.60GHz (with 36 vCPU)
 Sysbench 1.0.10
 
 you can check the original result log on `project4/results`.
