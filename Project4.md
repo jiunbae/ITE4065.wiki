@@ -9,7 +9,7 @@ Innodb's lock manager is the first bottleneck, aiming to improve the performance
 **This project is divided into two major milestones.**
 
 - [x] [Milestone 1](Project4#milestone-1): Resolve performance bottlenecks of read-only transaction (due date: Dec 6, 2017)
-- [x] [Milestone 2](Project4#milestone-2): Resolve performance bottlenecks of read/write transaction (due date: Dec 23, 2017)
+- [x] [Milestone 2](Project4#milestone-2): Resolve performance bottlenecks of read/write transaction (due date: Dec 24, 2017)
 
 # Analysis of lock manager
 
