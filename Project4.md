@@ -27,9 +27,9 @@ You can check rate of `PolicyMutex` close to 50%. However, it can not be seen in
 
 ## Read Process
 
-The Process of read operation is as follow.
+The Process of read operation is as follow. *(The innobase on the left and right is my implementation.)*
 
-![lock_mutex](https://github.com/MaybeS/ITE4065/blob/master/project4/images/lock_mutex.png?raw=true)
+![lock_mutex](https://github.com/MaybeS/ITE4065/blob/master/project4/images/design2.png?raw=true)
 
 *Figure 1. Read-only workload structure*
 
