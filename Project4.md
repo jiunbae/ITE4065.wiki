@@ -25,7 +25,7 @@ See *Image 2, Perf record of base model* and *Image 3, Perf record of enhanced m
 
 You can check rate of `PolicyMutex` close to 50%. However, it can not be seen in the improved version..
 
-## Read Process
+## Process
 
 The Process of read operation is as follow. *(The innobase on the left and right is my implementation.)*
 
