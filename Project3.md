@@ -56,6 +56,7 @@ size_t t = parser.get<size_t>("T", 60);
 ## Performance
 
 Checked in many clients. Here is my clients specs.
+
 - Macbook pro 13" 2016: i5-5257U 2.7GHz 2C4T, `g++ 5.4 based on LLVM version 9.0.0`
 - Linux Server: i7-7700k 4.2GHz 4C8T, `g++ 5.4`
 - ML Server: i7-5930K 3.5GHz 6C12T (and many GPUs, but no effect) `g++ 5.4`
@@ -63,7 +64,7 @@ Checked in many clients. Here is my clients specs.
 
 And each results is... (all result executed while 60 seconds)
 
-![result.png](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/raw/941c8fe0d7e5e2f1821f08804893694b6d8ae5e0/project3/results/result.png)
+![result.png](https://github.com/MaybeS/ITE4065/blob/master/project3/results/result.png?raw=true)
 
 I do not understand why SCSLab Server's return low performance than others.
 
