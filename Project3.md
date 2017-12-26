@@ -13,14 +13,14 @@ Implementation of Wait-Free Sanpshot
 
 The following classes are implemented. Click on the link to see my implementation.
 
-- [atomic::Snapshot](Namespace::Atomic#snapshot)
-- [atomic::Snapshot::StampedSnap](Namespace::atomic#Snapshot)
-- [atomic::Register](Namespace::atomic#reigster)
+- [atomic::Snapshot](https://github.com/MaybeS/ITE4065/wiki/Namespace::atomic#Snapshot)
+- [atomic::Snapshot::StampedSnap](https://github.com/MaybeS/ITE4065/wiki/Namespace::atomic#Snapshot)
+- [atomic::Register](https://github.com/MaybeS/ITE4065/wiki/Namespace::atomic#reigster)
 - [arg::Parser](Project2#argparser)
-- [thread::Pool](Namespace::thread#pool)
-- [util::Random](Namespace::util#random)
+- [thread::Pool](https://github.com/MaybeS/ITE4065/wiki/Namespace::thread#pool)
+- [util::Random](https://github.com/MaybeS/ITE4065/wiki/Namespace::util#random)
 
-See [atomic::Snapshot](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/wikis/namespace::atomic#Snapshot), major implementation of wait-free atomic snapshot. This class implements the specifications required by the assignment. Main thread just push snapshot random update to `thread::Pool`. 
+See [atomic::Snapshot](https://github.com/MaybeS/ITE4065/wiki/Namespace::atomic#Snapshot), major implementation of wait-free atomic snapshot. This class implements the specifications required by the assignment. Main thread just push snapshot random update to `thread::Pool`. 
 
 The following code is the main content of the main thread.
 
