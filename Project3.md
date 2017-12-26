@@ -13,12 +13,12 @@ Implementation of Wait-Free Sanpshot
 
 The following classes are implemented. Click on the link to see my implementation.
 
-- [atomic::Snapshot](namespace::atomic#Snapshot)
-- [atomic::Snapshot::StampedSnap](namespace::atomic#Snapshot)
-- [atomic::Register](namespace::atomic#reigster)
+- [atomic::Snapshot](Namespace::Atomic#snapshot)
+- [atomic::Snapshot::StampedSnap](Namespace::atomic#Snapshot)
+- [atomic::Register](Namespace::atomic#reigster)
 - [arg::Parser](Project2#argparser)
-- [thread::Pool](namespace::thread#pool)
-- [util::Random](namespace::util#random)
+- [thread::Pool](Namespace::thread#pool)
+- [util::Random](Namespace::util#random)
 
 See [atomic::Snapshot](https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2015004584/wikis/namespace::atomic#Snapshot), major implementation of wait-free atomic snapshot. This class implements the specifications required by the assignment. Main thread just push snapshot random update to `thread::Pool`. 
 
