@@ -1,4 +1,4 @@
-This page for documentation Project 3: Wait-Free Sanpshot
+This page for documentation Project3: Wait-Free Snapshot
 
 # Review
 Implementation of Wait-Free Sanpshot
